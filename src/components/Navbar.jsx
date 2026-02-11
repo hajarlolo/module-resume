@@ -1,8 +1,15 @@
 import React from 'react';
 
 const Navbar = ({ currentPage, setCurrentPage }) => {
-    // Concepts names are standard in English but understood in French context.
-    const pages = ['Agile', 'Scrum', 'Jira', 'QCM', 'Scenarios'];
+    // Chapitres du module HOLE
+    const pages = [
+        'Fondamentaux de gestion de projet',
+        'Planifier un projet',
+        'Approche Agile',
+        'Git',
+        'SonarQube',
+        'DevOps CI/CD',
+    ];
 
     return (
         <nav className="navbar">

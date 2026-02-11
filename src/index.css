@@ -175,6 +175,42 @@ p {
   font-weight: bold;
 }
 
+/* Sub-navbar (Cours / EFM) */
+.sub-navbar {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem 0.5rem;
+  position: sticky;
+  top: 64px;
+  z-index: 90;
+  background: rgba(240, 249, 255, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.sub-nav-item {
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sub-nav-item:hover {
+  color: var(--primary);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.sub-nav-item.active {
+  background: linear-gradient(90deg, #eef2ff, #e0f2fe);
+  color: var(--primary);
+  border: 1px solid #bfdbfe;
+  font-weight: 600;
+}
+
 /* Compact Detail View */
 .detail-view {
   margin-top: 1.5rem;

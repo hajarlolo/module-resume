@@ -1,30 +1,34 @@
 import React, { useState } from 'react';
 import Navbar from './components/Navbar';
-import Agile from './pages/Agile';
-import Scrum from './pages/Scrum';
-import QCM from './pages/QCM';
-import Scenarios from './pages/Scenarios';
-import Jira from './pages/Jira';
+import Hole from './pages/Hole';
 
 function App() {
-    const [currentPage, setCurrentPage] = useState('Agile');
-
-    const renderPage = () => {
-        switch (currentPage) {
-            case 'Agile': return <Agile />;
-            case 'Scrum': return <Scrum />;
-            case 'QCM': return <QCM />;
-            case 'Scenarios': return <Scenarios />;
-            case 'Jira': return <Jira />;
-            default: return <Agile />;
-        }
-    }
+    // Chapitres principaux
+    const [currentPage, setCurrentPage] = useState('Fondamentaux de gestion de projet');
+    // Sous-navigation : Cours / EFM
+    const [currentMode, setCurrentMode] = useState('Cours');
 
     return (
         <div className="app-container">
             <Navbar currentPage={currentPage} setCurrentPage={setCurrentPage} />
+
+            <div className="sub-navbar">
+                <button
+                    className={`sub-nav-item ${currentMode === 'Cours' ? 'active' : ''}`}
+                    onClick={() => setCurrentMode('Cours')}
+                >
+                    Cours / Définitions
+                </button>
+                <button
+                    className={`sub-nav-item ${currentMode === 'EFM' ? 'active' : ''}`}
+                    onClick={() => setCurrentMode('EFM')}
+                >
+                    EFM / Exercices
+                </button>
+            </div>
+
             <main className="main-content">
-                {renderPage()}
+                <Hole currentChapter={currentPage} currentMode={currentMode} />
             </main>
         </div>
     );
