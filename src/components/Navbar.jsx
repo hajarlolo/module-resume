@@ -6,8 +6,8 @@ const Navbar = ({ currentPage, setCurrentPage }) => {
         'Fondamentaux de gestion de projet',
         'Planifier un projet',
         'Approche Agile',
-        'Git',
-        'SonarQube',
+        'Gestion des versions',
+        'Qualité du code',
         'DevOps CI/CD',
     ];
 

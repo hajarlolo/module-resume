@@ -211,33 +211,66 @@ Tests d'accept.  Tests système   Tests unitaires`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>1.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Donner une définition simple d&apos;un projet informatique.</td>
-                                        <td style={{ padding: '0.5rem' }}>Effort <strong>temporaire</strong> pour créer un produit ou service <strong>unique</strong> répondant à un besoin précis.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Définir la notion de projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Un <strong>projet</strong> est une démarche temporaire (avec un début et une fin définis) entreprise pour créer un produit, un service ou un résultat unique.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Citer 3 parties prenantes principales dans un projet.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>Client</strong>, <strong>chef de projet</strong>, <strong>équipe projet</strong> (on peut aussi citer sponsor, utilisateurs).</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Qu’est-ce que la gestion de projet ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>La <strong>gestion de projet</strong> est l’application de connaissances, de compétences, d’outils et de techniques aux activités du projet afin d’en atteindre les exigences.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q3. Vrai ou Faux : dans une approche traditionnelle, les changements sont faciles à intégrer en cours de projet.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>Faux</strong> – les changements sont coûteux et difficiles.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. Quelles sont les phases du cycle de vie d’un projet ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>
+                                            1. <strong>Initialisation</strong> (cadrage)<br />
+                                            2. <strong>Planification</strong> (organisation)<br />
+                                            3. <strong>Exécution</strong> (réalisation)<br />
+                                            4. <strong>Clôture</strong> (bilan)
+                                        </td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q4. Compléter : dans le triangle projet, si je réduis fortement le délai, je dois ajuster le ______ ou le ______.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>coût</strong> (plus de ressources) ou <strong>périmètre/qualité</strong> (moins de fonctionnalités).</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q4. Citer deux objectifs principaux de la gestion de projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Livrer le projet dans les <strong>délais</strong> et respecter le <strong>budget</strong>.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q5. Donner 2 différences clés entre cycle en V et Scrum.</td>
-                                        <td style={{ padding: '0.5rem' }}>Cycle en V : phases longues, une seule livraison; Scrum : sprints courts, livraisons fréquentes, forte adaptation aux changements.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q5. Citer deux méthodes traditionnelles de gestion de projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>La méthode en <strong>Cascade</strong> (Waterfall) et le modèle en <strong>V</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. Expliquer le triangle de gestion de projet (Coût – Délai – Qualité).</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Aussi appelé &quot;triple contrainte&quot;. La <strong>qualité</strong> est le résultat de l’équilibre entre les <strong>coûts</strong> et les <strong>délais</strong>. Modifier un point impacte les autres.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Qu’est-ce qu’un livrable dans un projet ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Un <strong>livrable</strong> est un produit, résultat ou capacité unique et vérifiable devant être produit pour terminer une phase ou le projet.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Donner deux exemples de contraintes de projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>Le budget</strong> (financier) et <strong>Les délais</strong> (temps).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q9. Comparer l’approche descendante et combinée.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>Descendante</strong> : du général au particulier (Top-down). <strong>Combinée</strong> : mélange découpage hiérarchique et brainstorming équipe.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q10. Donner avantages et inconvénients de la méthode en cascade.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>Avantages</strong> : Simple, jalons clairs. <strong>Inconvénients</strong> : Rigide, effet tunnel (client ne voit le résultat qu&apos;à la fin).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q11. Pourquoi dit-on que la méthode en cascade est rigide ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Car chaque phase doit être <strong>terminée</strong> avant la suivante. Revenir en arrière est très coûteux.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem' }}>Q12. Citer trois avantages de l’approche agile.</td>
+                                        <td style={{ padding: '0.5rem' }}>1. Adaptabilité aux changements. 2. Livraison fréquente. 3. Collaboration client continue.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -460,37 +493,132 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>2.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Quel est l&apos;objectif principal de l&apos;analyse du cahier des charges ?</td>
-                                        <td style={{ padding: '0.5rem' }}>Comprendre précisément le <strong>besoin du client</strong> pour définir le périmètre et les objectifs du projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Qu’est-ce que la planification d’un projet ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Consiste à définir les activités, estimer ressources/durées et déterminer dates début/fin.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Donner un exemple de risque technique et un exemple de risque organisationnel.</td>
-                                        <td style={{ padding: '0.5rem' }}>Technique : nouvelle techno non maîtrisée. Organisationnel : indisponibilité d&apos;un développeur clé.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Quel est l’objectif d’un diagramme de Gantt ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Visualiser dans le temps la planification des tâches, leurs chevauchements et dépendances.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q3. Expliquer en une phrase ce qu&apos;est le chemin critique.</td>
-                                        <td style={{ padding: '0.5rem' }}>Suite de tâches qui <strong>détermine la durée totale</strong> du projet.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. Quel est l’objectif de la méthode PERT ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Optimiser la durée totale en analysant les dépendances et le chemin critique.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q4. Pourquoi décomposer les fonctionnalités en petites tâches ?</td>
-                                        <td style={{ padding: '0.5rem' }}>Pour mieux <strong>estimer, planifier et affecter</strong> le travail, et suivre l&apos;avancement.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q4. Différence Gantt vs PERT ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>PERT est un <strong>réseau logique</strong> (liens), Gantt est un <strong>calendrier</strong> (dates).</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q5. Citer 2 moyens de maîtriser les coûts d&apos;un projet.</td>
-                                        <td style={{ padding: '0.5rem' }}>Suivi régulier du budget, ajustement du périmètre, optimisation de la charge des ressources.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q5. Que signifie R.A.C.I ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>R</strong>éalisateur, <strong>A</strong>pprobateur, <strong>C</strong>onsulté, <strong>I</strong>nformé.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. À quoi sert la matrice RACI ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Outil de gestion des rôles pour éviter conflits ou oublis.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Types de risques projets ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Techniques, Humains/Organisationnels, Externes, Planification.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Exemples de risques techniques ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Problème de performance, incompatibilité système.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q9. Exemples de risques organisationnels ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Départ d’un membre clé, manque de disponibilité utilisateurs.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q10. Importance identification risques ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Pour <strong>anticiper</strong> et prévoir des plans d&apos;action.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q11. Qu’est-ce qu’un jalon ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Événement marquant sans durée (date zéro) validant une étape importante.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem' }}>Q12. Définir chemin critique.</td>
+                                        <td style={{ padding: '0.5rem' }}>Séquence de tâches déterminant la durée totale du projet. Tout retard ici retarde le projet.</td>
                                     </tr>
                                 </tbody>
-                            </table>
+                            </table><br></br>
+                            <h3>2.C – Exercices Pratiques (Images)</h3>
+
+                            {/* Exercice 1 */}
+                            <div style={{ marginBottom: '3rem' }}>
+                                <h4 style={{ borderBottom: '1px solid #ccc', paddingBottom: '0.5rem' }}>Exercice 1</h4>
+                                <div style={{ marginBottom: '1.5rem' }}>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#3b82f6' }}>Donnée :</p>
+                                    <img
+                                        src="/section3/donnée/tableau 1.png"
+                                        alt="Exercice 1 Donnée"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                                <div>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#10b981' }}>Correction :</p>
+                                    <img
+                                        src="/section3/correction/tab1.jpeg"
+                                        alt="Exercice 1 Correction"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                            </div>
+
+                            {/* Exercice 2 */}
+                            <div style={{ marginBottom: '3rem' }}>
+                                <h4 style={{ borderBottom: '1px solid #ccc', paddingBottom: '0.5rem' }}>Exercice 2</h4>
+                                <div style={{ marginBottom: '1.5rem' }}>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#3b82f6' }}>Donnée :</p>
+                                    <img
+                                        src="/section3/donnée/tableau 2.png"
+                                        alt="Exercice 2 Donnée"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                                <div>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#10b981' }}>Correction :</p>
+                                    <img
+                                        src="/section3/correction/tab 2.jpeg"
+                                        alt="Exercice 2 Correction"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                            </div>
+
+                            {/* Exercice 3 */}
+                            <div style={{ marginBottom: '1rem' }}>
+                                <h4 style={{ borderBottom: '1px solid #ccc', paddingBottom: '0.5rem' }}>Exercice 3</h4>
+                                <div style={{ marginBottom: '1.5rem' }}>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#3b82f6' }}>Donnée :</p>
+                                    <img
+                                        src="/section3/donnée/tableau 3.png"
+                                        alt="Exercice 3 Donnée"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                                <div>
+                                    <p style={{ fontWeight: 'bold', marginBottom: '0.5rem', color: '#10b981' }}>Correction :</p>
+                                    <img
+                                        src="/section3/correction/tab 3.jpeg"
+                                        alt="Exercice 3 Correction"
+                                        style={{ maxWidth: '100%', height: 'auto', borderRadius: '0.5rem', border: '1px solid #e5e7eb' }}
+                                    />
+                                </div>
+                            </div>
+
                         </div>
+
+
                     )}
                 </section>
             )}
@@ -607,33 +735,66 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>3.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Citer les 3 piliers de Scrum.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>Transparence</strong>, <strong>inspection</strong>, <strong>adaptation</strong>.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Qu’est-ce que la méthodologie Agile ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Approche itérative et incrémentale privilégiant satisfaction client, adaptation et collaboration.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Quel est le rôle principal du Product Owner ?</td>
-                                        <td style={{ padding: '0.5rem' }}>Porter la vision du produit et <strong>prioriser le Product Backlog</strong>.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Citer les valeurs du Manifeste Agile.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>
+                                            1. Individus & interactions &gt; processus<br />
+                                            2. Logiciel opérationnel &gt; documentation<br />
+                                            3. Collaboration client &gt; contrat<br />
+                                            4. Adaptation changement &gt; plan
+                                        </td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q3. Dans Jira, à quoi sert le backlog ?</td>
-                                        <td style={{ padding: '0.5rem' }}>À lister et organiser toutes les <strong>tâches / user stories</strong> à réaliser.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. Quels sont les trois piliers de Scrum ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>Transparence</strong>, <strong>Inspection</strong>, <strong>Adaptation</strong>.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q4. Vrai ou Faux : l&apos;incrément doit être potentiellement livrable à chaque fin de sprint.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>Vrai</strong>.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q4. Citer les rôles dans Scrum.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Product Owner, Scrum Master, Développeurs.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q5. Donner 2 actions typiques faites dans Jira pendant un sprint.</td>
-                                        <td style={{ padding: '0.5rem' }}>Créer/mettre à jour des tâches, changer leur statut, affecter les tâches aux membres, suivre le burndown chart.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q5. Rôle du Scrum Master ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Garant de la méthode, facilitateur, supprime les obstacles.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. Rôle du Product Owner ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Représente les utilisateurs, maximise la valeur, gère le Product Backlog.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Qu’est-ce qu’un Sprint ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Itération de durée fixe (ex: 2 semaines) produisant un incrément livrable.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Qu’est-ce que le Product Backlog ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Liste ordonnée et évolutive des besoins/fonctionnalités produit.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q9. Pourquoi Scrum favorise la communication ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Grâce aux cérémonies (Daily, Review...) pour échanges continus.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q10. Rôle de Jira dans une équipe Agile ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Outil pour créer, organiser, prioriser les user stories et visualiser le workflow.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q11. Deux avantages de Jira ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Centralisation de l&apos;information et rapports de suivi (Burn-down).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem' }}>Q12. Exemple d’utilisation de Jira ?</td>
+                                        <td style={{ padding: '0.5rem' }}>Gérer le cycle de vie des tickets : &quot;À faire&quot; → &quot;En cours&quot; → &quot;Terminé&quot;.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -643,7 +804,7 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
             )}
 
             {/* ============================ CHAPITRE 4 ============================ */}
-            {currentChapter === 'Git' && (
+            {currentChapter === 'Gestion des versions' && (
                 <section style={{ marginBottom: '3rem' }}>
                     <h2 className="text-center">4. Gestion de versions (Git)</h2>
 
@@ -713,6 +874,87 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                                 <li><code>git push origin &lt;branche&gt;</code> : Envoie vos commits locaux vers le dépôt distant.</li>
                                 <li><code>git pull origin &lt;branche&gt;</code> : Récupère et fusionne les modifications distantes sur votre machine.</li>
                             </ul>
+                            <h5>4. Gestion des Branches</h5>
+                            <ul>
+                                <li><code>git branch</code> : Affiche la liste des branches locales.</li>
+                                <li><code>git branch &lt;nom_branche&gt;</code> : Crée une nouvelle branche.</li>
+                                <li><code>git checkout &lt;nom_branche&gt;</code> : Bascule vers une branche.</li>
+                                <li><code>git checkout -b &lt;nom_branche&gt;</code> : Crée une branche et bascule directement dessus.</li>
+                                <li><code>git switch &lt;nom_branche&gt;</code> : Change de branche (commande moderne).</li>
+                                <li><code>git switch -c &lt;nom_branche&gt;</code> : Crée une branche et bascule dessus.</li>
+                                <li><code>git branch -d &lt;nom_branche&gt;</code> : Supprime une branche locale (si fusionnée).</li>
+                                <li><code>git branch -D &lt;nom_branche&gt;</code> : Supprime une branche locale (forcé).</li>
+                            </ul>
+
+                            <h5>5. Fusion (Merge) et Conflits</h5>
+                            <ul>
+                                <li><code>git merge &lt;nom_branche&gt;</code> : Fusionne une branche dans la branche actuelle.</li>
+                                <li><code>git diff</code> : Affiche les différences entre fichiers modifiés et dernière version.</li>
+                                <li><code>git diff --staged</code> : Affiche les différences des fichiers déjà ajoutés au staging.</li>
+                            </ul>
+
+                            <h5>6. Récupération et Mise à jour du dépôt distant</h5>
+                            <ul>
+                                <li><code>git fetch</code> : Récupère les modifications distantes sans fusionner.</li>
+                                <li><code>git remote -v</code> : Affiche les dépôts distants configurés.</li>
+                                <li><code>git push -u origin &lt;branche&gt;</code> : Définit la branche distante par défaut (tracking).</li>
+                                <li><code>git push origin --delete &lt;nom_branche&gt;</code> : Supprime une branche distante sur GitHub.</li>
+                            </ul>
+
+                            <h5>7. Annuler et Corriger (Commandes importantes)</h5>
+                            <ul>
+                                <li><code>git restore &lt;fichier&gt;</code> : Annule les modifications locales d’un fichier.</li>
+                                <li><code>git restore --staged &lt;fichier&gt;</code> : Retire un fichier du staging area.</li>
+                                <li><code>git reset HEAD &lt;fichier&gt;</code> : Retire un fichier du staging (ancienne méthode).</li>
+                                <li><code>git reset --soft HEAD~1</code> : Annule le dernier commit mais garde les fichiers en staging.</li>
+                                <li><code>git reset --hard HEAD~1</code> : Annule le dernier commit et supprime les modifications (dangereux).</li>
+                                <li><code>git revert &lt;id_commit&gt;</code> : Annule un commit en créant un nouveau commit inverse.</li>
+                            </ul>
+
+                            <h5>8. Historique et Inspection avancée</h5>
+                            <ul>
+                                <li><code>git log</code> : Affiche l’historique complet des commits.</li>
+                                <li><code>git log --graph --oneline</code> : Affiche l’historique sous forme de graphe.</li>
+                                <li><code>git show &lt;id_commit&gt;</code> : Affiche les détails d’un commit (modifications incluses).</li>
+                                <li><code>git blame &lt;fichier&gt;</code> : Affiche qui a modifié chaque ligne d’un fichier.</li>
+                            </ul>
+
+                            <h5>9. Configuration Git</h5>
+                            <ul>
+                                <li><code>git config --global user.name "Nom"</code> : Définit le nom de l’utilisateur.</li>
+                                <li><code>git config --global user.email "email"</code> : Définit l’adresse email de l’utilisateur.</li>
+                                <li><code>git config --list</code> : Affiche toute la configuration actuelle.</li>
+                            </ul>
+
+                            <h5>10. Sauvegarde temporaire (Stash)</h5>
+                            <ul>
+                                <li><code>git stash</code> : Sauvegarde temporairement les modifications non commit.</li>
+                                <li><code>git stash list</code> : Affiche la liste des stash enregistrés.</li>
+                                <li><code>git stash pop</code> : Restaure les modifications sauvegardées et supprime le stash.</li>
+                                <li><code>git stash apply</code> : Restaure les modifications sans supprimer le stash.</li>
+                            </ul>
+
+                            <h5>11. Tags (Versionning)</h5>
+                            <ul>
+                                <li><code>git tag</code> : Affiche la liste des tags.</li>
+                                <li><code>git tag v1.0</code> : Crée un tag de version.</li>
+                                <li><code>git push origin v1.0</code> : Envoie un tag vers GitHub.</li>
+                                <li><code>git push origin --tags</code> : Envoie tous les tags vers GitHub.</li>
+                            </ul>
+
+                            <h5>12. Commandes Linux utiles (vocabulaire EFM)</h5>
+                            <ul>
+                                <li><code>mkdir &lt;dossier&gt;</code> : Crée un dossier.</li>
+                                <li><code>cd &lt;dossier&gt;</code> : Se déplacer dans un dossier.</li>
+                                <li><code>ls</code> : Affiche les fichiers du dossier.</li>
+                                <li><code>touch &lt;fichier&gt;</code> : Crée un fichier vide.</li>
+                                <li><code>rm &lt;fichier&gt;</code> : Supprime un fichier.</li>
+                                <li><code>rm -r &lt;dossier&gt;</code> : Supprime un dossier.</li>
+                                <li><code>cat &lt;fichier&gt;</code> : Affiche le contenu d’un fichier.</li>
+                                <li><code>echo "texte" &gt; fichier.txt</code> : Crée et écrit du texte dans un fichier.</li>
+                                <li><code>echo "texte" &gt;&gt; fichier.txt</code> : Ajoute du texte à la fin d’un fichier.</li>
+                            </ul>
+
 
                             <h4>III. Branches et Gestion des Conflits</h4>
                             <h5>Une branche :</h5>
@@ -856,25 +1098,62 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>4.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Citer 3 commandes Git de base.</td>
-                                        <td style={{ padding: '0.5rem' }}><code>git status</code>, <code>git add</code>, <code>git commit</code>, <code>git push</code>, <code>git pull</code> (au moins 3).</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Qu’est-ce qu’un système de contrôle de version ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Outil qui enregistre les changements de fichiers dans le temps pour gérer l&apos;historique.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Quel est l&apos;intérêt principal d&apos;utiliser des branches ?</td>
-                                        <td style={{ padding: '0.5rem' }}>Isoler les développements par fonctionnalité pour éviter de casser la branche principale.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Citer deux avantages d’un système de gestion de versions.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Historique complet + Travail collaboratif sans écrasement.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q3. Vrai ou Faux : GitLab ne sait pas faire de CI/CD.</td>
-                                        <td style={{ padding: '0.5rem' }}><strong>Faux</strong> – GitLab intègre une plateforme CI/CD complète.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. Que signifie Git ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Système de contrôle de version <strong>décentralisé</strong> (DVCS).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q4. Que signifie GitLab ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>GitLab est une **plateforme web** (forge logicielle) qui héberge des dépôts Git et ajoute des fonctionnalités comme la gestion de tickets, l’intégration continue (CI/CD) et la revue de code.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q5. Différence Git vs GitHub ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><strong>Git</strong> = outil (moteur local). <br /> <strong>GitHub</strong> = service Cloud (hébergement).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. Commandes clone et push ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><code>git clone &lt;url&gt;</code> pour copier. <br /> <code>git push</code> pour envoyer.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Commandes init et status ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><code>git init</code> (créer dépôt). <br /> <code>git status</code> (voir état).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Commandes add et commit ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><code>git add .</code> (ajouter). <br /> <code>git commit -m &quot;msg&quot;</code> (sauvegarder).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q9. Commandes branche ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><code>git branch &lt;nom&gt;</code> (créer). <br /> <code>git switch &lt;nom&gt;</code> (changer).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q10. Commande récupérer modification d'une branche distante ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}><code>git pull</code> </td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q11. Citer trois avantages de Git.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>1. Travail hors-ligne.    <br /> 2. Branches faciles. <br /> 3. Rapidité/Sécurité.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q12. Citer deux différences majeures entre GitHub et GitLab.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>1. GitHub est plus orienté développement open source, tandis que GitLab est plus orienté DevOps. <br />
+                                            2. GitHub est plus orienté développement open source, tandis que GitLab est plus orienté DevOps.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -884,7 +1163,7 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
             )}
 
             {/* ============================ CHAPITRE 5 ============================ */}
-            {currentChapter === 'SonarQube' && (
+            {currentChapter === 'Qualité du code' && (
                 <section style={{ marginBottom: '3rem' }}>
                     <h2 className="text-center">5. Qualité du code (SonarQube)</h2>
 
@@ -924,12 +1203,68 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                                 <li><strong>Couverture</strong> : proportion de code couverte par des tests (via PHPUnit par exemple).</li>
                             </ul>
 
-                            <h4>5. Mesures affichées par SonarQube</h4>
-                            <p>SonarQube fournit des scores clairs pour trois axes principaux :</p>
+                            <h4>5. Mesures et Notes affichées par SonarQube</h4>
+                            <p>SonarQube utilise un système de notation de <strong>A à E</strong> pour évaluer le risque et la qualité sur plusieurs axes. Voici comment interpréter ces notes :</p>
+
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '1rem', marginBottom: '1.5rem', fontSize: '0.9rem' }}>
+                                <thead>
+                                    <tr style={{ backgroundColor: '#1e293b', color: 'white' }}>
+                                        <th style={{ padding: '0.75rem', border: '1px solid #334155', textAlign: 'center' }}>Note</th>
+                                        <th style={{ padding: '0.75rem', border: '1px solid #334155', textAlign: 'left' }}>Signification & Critères</th>
+                                        <th style={{ padding: '0.75rem', border: '1px solid #334155', textAlign: 'center' }}>Niveau de Risque</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center', fontWeight: 'bold', color: '#16a34a' }}>A</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0' }}>Aucun bug / vulnérabilité, ou dette technique très faible.</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center' }}><span style={{ backgroundColor: '#dcfce7', color: '#166534', padding: '0.2rem 0.5rem', borderRadius: '0.25rem', fontSize: '0.8rem' }}>Faible</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center', fontWeight: 'bold', color: '#84cc16' }}>B</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0' }}>Au moins 1 bug mineur ou 1 vulnérabilité mineure.</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center' }}><span style={{ backgroundColor: '#f0fdf4', color: '#15803d', padding: '0.2rem 0.5rem', borderRadius: '0.25rem', fontSize: '0.8rem' }}>Jaloux</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center', fontWeight: 'bold', color: '#eab308' }}>C</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0' }}>Au moins 1 bug majeur ou 1 vulnérabilité majeure.</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center' }}><span style={{ backgroundColor: '#fef9c3', color: '#854d0e', padding: '0.2rem 0.5rem', borderRadius: '0.25rem', fontSize: '0.8rem' }}>Moyen</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center', fontWeight: 'bold', color: '#f97316' }}>D</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0' }}>Au moins 1 bug critique ou 1 vulnérabilité critique.</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center' }}><span style={{ backgroundColor: '#ffedd5', color: '#9a3412', padding: '0.2rem 0.5rem', borderRadius: '0.25rem', fontSize: '0.8rem' }}>Élevé</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center', fontWeight: 'bold', color: '#ef4444' }}>E</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0' }}>Au moins 1 bug bloquant. Code très difficile à maintenir.</td>
+                                        <td style={{ padding: '0.75rem', border: '1px solid #e2e8f0', textAlign: 'center' }}><span style={{ backgroundColor: '#fee2e2', color: '#991b1b', padding: '0.2rem 0.5rem', borderRadius: '0.25rem', fontSize: '0.8rem' }}>Critique</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <h5>Détail des métriques clés</h5>
+                            <dl>
+                                <dt><strong>Reliability Rating (Bugs)</strong></dt>
+                                <dd>Note basée sur la gravité du pire bug trouvé. (E = Bug bloquant).</dd>
+                                <br />
+                                <dt><strong>Security Rating (Vulnerabilities)</strong></dt>
+                                <dd>Note basée sur la gravité de la pire vulnérabilité trouvée. (E = Faille critique).</dd>
+                                <br />
+                                <dt><strong>Maintainability (Code Smells / Dette Technique)</strong></dt>
+                                <dd>Note basée sur le ratio de dette technique (temps pour fixer / temps de dev). A &lt; 5%, E &gt; 50%.</dd>
+                                <br />
+                                <dt><strong>Security Review Rating (Security Hotspots)</strong></dt>
+                                <dd>Pourcentage de hotspots (points sensibles de sécurité) qui ont été <em>revus</em> par un humain. (A = &ge; 80% revus, E &lt; 30%).</dd>
+                            </dl>
+
+                            <h5>Autres Indicateurs Importants</h5>
                             <ul>
-                                <li><strong>Maintenabilité</strong> : facilité à modifier le code.</li>
-                                <li><strong>Fiabilité</strong> : capacité du code à fonctionner sans bug.</li>
-                                <li><strong>Sécurité</strong> : résistance aux vulnérabilités.</li>
+                                <li><strong>Coverage (%)</strong> : Pourcentage du code exécuté par les tests unitaires. Vise &gt; 80%.</li>
+                                <li><strong>Duplications (%)</strong> : Pourcentage de code copié-collé. Doit être le plus bas possible.</li>
+                                <li><strong>Complexity</strong> : Complexité cyclomatique moyenne. Si élevé, code dur à tester et maintenir.</li>
+                                <li><strong>Technical Debt</strong> : Estimation du temps nécessaire pour corriger tous les Code Smells.</li>
+                                <li><strong>Quality Gate (Passed/Failed)</strong> : Verdict final. Si &quot;Failed&quot;, le code ne doit pas aller en production.</li>
                             </ul>
 
                             <h4>6. SonarScanner & workflow</h4>
@@ -1012,21 +1347,57 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>5.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Donner un exemple de métrique suivie par SonarQube.</td>
-                                        <td style={{ padding: '0.5rem' }}>Complexité cyclomatique, couverture de tests, nombre de bugs, dette technique, code smells.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Qu’est-ce que la qualité du code ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Mesure de la <strong>maintenabilité</strong>, <strong>fiabilité</strong> et <strong>efficacité</strong>. Code propre et testé.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Citer 2 avantages d&apos;utiliser un outil comme SonarQube.</td>
-                                        <td style={{ padding: '0.5rem' }}>Améliorer la qualité du code, détecter les bugs tôt, suivre la dette technique dans le temps.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Pourquoi est-ce important ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Réduit bugs et coût de maintenance, facilite intégration nouveaux devs.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. Comment mesurer ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Tests auto, analyse statique (SonarQube), revue de code.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q4. Qu’est-ce que SonarQube ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Plateforme d’<strong>inspection continue</strong> (analyse statique) pour détecter anomalies.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. Types de défauts identifiés ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Bugs, Vulnérabilités, Code Smells, Duplications.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Définir Bug, Vulnérabilité, Code Smell.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>
+                                            <strong>Bug</strong> : Erreur runtime.<br />
+                                            <strong>Vulnérabilité</strong> : Faille sécurité.<br />
+                                            <strong>Code Smell</strong> : Défaut conception (maintenance difficile).
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Dette technique ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Coût futur du &quot;Rework&quot; causé par des solutions rapides/sales maintenant.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q9. Quality Gate ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Seuils de validation (Feu vert/rouge) pour accepter le code en prod.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q10. Notes A à E ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Notation maintenabilité/sécurité. <strong>A</strong>=Excellent, <strong>E</strong>=Critique.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem' }}>Q12. SonarQube remplace-t-il les tests ?</td>
+                                        <td style={{ padding: '0.5rem' }}><strong>Non</strong>. Il fait de l&apos;analyse statique. Les tests font de l&apos;analyse dynamique. Ils sont complémentaires.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -1035,7 +1406,7 @@ Les deux tâches sont sur le chemin critique (marge totale = 0).`}
                 </section>
             )}
 
-            {/* ============================ CHAPITRE 5 ============================ */}
+            {/* ============================ CHAPITRE 6 ============================ */}
             {currentChapter === 'DevOps CI/CD' && (
                 <section style={{ marginBottom: '3rem' }}>
                     <h2 className="text-center">6. Mettre en œuvre les outils de la chaîne DevOps</h2>
@@ -1184,33 +1555,45 @@ CMD ["npm", "start"]`}
                     {currentMode === 'EFM' && (
                         <div className="glass-card" style={{ marginTop: '1.5rem' }}>
                             <h3>6.B – EFM (Questions + correction)</h3>
-                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.95rem' }}>
+                            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.9rem' }}>
                                 <thead>
                                     <tr>
-                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '60%' }}>Question</th>
+                                        <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem', width: '40%' }}>Question</th>
                                         <th style={{ borderBottom: '1px solid #e5e7eb', padding: '0.5rem' }}>Correction</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q1. Expliquer en une phrase l&apos;objectif de DevOps.</td>
-                                        <td style={{ padding: '0.5rem' }}>Rapprocher développement et opérations pour <strong>livrer plus vite et plus fiable</strong>.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q1. Qu’est-ce que le DevOps ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Culture/Pratique de collaboration Dev + Ops pour cycle de dev court et fiable.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q2. Quelle est la différence entre CI et CD ?</td>
-                                        <td style={{ padding: '0.5rem' }}>CI : intégration fréquente avec tests automatiques. CD : déploiement automatique des versions validées.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q2. Objectif principal ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Accélérer livraison logicielle fiable via automatisation.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q3. Dans GitLab, où définit-on la configuration du pipeline ?</td>
-                                        <td style={{ padding: '0.5rem' }}>Dans le fichier <code>.gitlab-ci.yml</code> à la racine du dépôt.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q3. TTM (Time To Market) ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Temps entre l&apos;idée et la disponibilité produit pour les utilisateurs.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q4. Citer 2 avantages d&apos;un pipeline CI/CD.</td>
-                                        <td style={{ padding: '0.5rem' }}>Moins d&apos;erreurs manuelles, détection rapide des problèmes, déploiements plus fréquents et plus sûrs.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q5. CI (Intégration Continue) ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Fusion fréquente du code (plusieurs fois/jour) avec tests automatiques.</td>
                                     </tr>
                                     <tr>
-                                        <td style={{ padding: '0.5rem' }}>Q5. Donner un exemple de stage et un exemple de job dans un pipeline.</td>
-                                        <td style={{ padding: '0.5rem' }}>Stage : <em>test</em>. Job : exécuter <code>npm test</code> ou <code>pytest</code>.</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q6. CD (Déploiement Continu) ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Extension de CI : mise en prod automatique sans intervention humaine.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q7. Différence CI vs CD ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>CI s&apos;arrête aux tests/artefacts. CD déploie en production auto.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Q8. Pipeline CI/CD ?</td>
+                                        <td style={{ padding: '0.5rem', borderBottom: '1px solid #eee' }}>Automatisation étapes : Commit → Build → Test → Package → Deploy.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style={{ padding: '0.5rem' }}>Q10. Deux avantages automatisation ?</td>
+                                        <td style={{ padding: '0.5rem' }}>1. Réduction erreurs humaines. 2. Rapidité (délivrance fréquente).</td>
                                     </tr>
                                 </tbody>
                             </table>
