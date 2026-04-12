@@ -1,19 +1,9 @@
 import React from 'react';
 
-const Navbar = ({ currentPage, setCurrentPage }) => {
-    // Chapitres du module HOLE
-    const pages = [
-        'Fondamentaux de gestion de projet',
-        'Planifier un projet',
-        'Approche Agile',
-        'Gestion des versions',
-        'Qualité du code',
-        'DevOps CI/CD',
-    ];
-
+const Navbar = ({ currentPage, setCurrentPage, chapters }) => {
     return (
         <nav className="navbar">
-            {pages.map(page => (
+            {chapters && chapters.map(page => (
                 <button
                     key={page}
                     onClick={() => setCurrentPage(page)}

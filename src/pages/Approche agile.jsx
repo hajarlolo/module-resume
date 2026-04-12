@@ -1606,4 +1606,3 @@ CMD ["npm", "start"]`}
 };
 
 export default Hole;
-
