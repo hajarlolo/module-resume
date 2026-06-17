@@ -1,10 +1,10 @@
 import React from 'react';
 
-const Hole = ({ currentChapter, currentMode }) => {
+const Agile = ({ currentChapter, currentMode }) => {
     return (
         <div style={{ maxWidth: '1100px', margin: '0 auto', paddingBottom: '4rem' }}>
             <header style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-                <h1>Résumé de cours – Module HOLE</h1>
+                <h1>Résumé de cours – Module Agile</h1>
                 <p style={{ maxWidth: '800px', margin: '0.5rem auto 0' }}>
                     Fondamentaux de gestion de projet, planification, approche Agile, Git &amp; qualité du code, et chaîne DevOps CI/CD.
                     Résumé clair pour réviser rapidement avant les EFM.
@@ -1605,4 +1605,4 @@ CMD ["npm", "start"]`}
     );
 };
 
-export default Hole;
+export default Agile;

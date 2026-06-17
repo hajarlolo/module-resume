@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Sidebar from './components/Sidebar';
-import Hole from './pages/Approche agile'; // Renamed import to be more descriptive
+import Agile from './pages/ApprocheAgile'; // Fixed path for Vercel/deployment compatibility
 import CloudNative from './pages/CloudNative';
+import BackEndDev from './pages/BackEndDev';
+import GestionBD from './pages/GestionBD';
 import { modules } from './data/modules';
 
 function App() {
@@ -17,40 +19,44 @@ function App() {
 
     return (
         <div className="app-container">
-            <Sidebar 
-                currentModuleId={currentModuleId} 
-                setCurrentModuleId={setCurrentModuleId} 
+            <Sidebar
+                currentModuleId={currentModuleId}
+                setCurrentModuleId={setCurrentModuleId}
                 setCurrentPage={setCurrentPage}
             />
-            
+
             <div className="content-wrapper">
-                <Navbar 
-                    currentPage={currentPage} 
-                    setCurrentPage={setCurrentPage} 
-                    chapters={currentModule.chapters}
+                <Navbar
+                    currentPage={currentPage}
+                    setCurrentPage={setCurrentPage}
+                    chapters={currentModule?.chapters || []}
                 />
 
                 <div className="sub-navbar">
                     <button
                         className={`sub-nav-item ${currentMode === 'Cours' ? 'active' : ''}`}
-                        onClick={() => setCurrentMode('Cours')}
+                        onClick={() => setCurrentMode('Cours') } hidden
                     >
-                        Cours / Définitions
                     </button>
                     <button
                         className={`sub-nav-item ${currentMode === 'EFM' ? 'active' : ''}`}
-                        onClick={() => setCurrentMode('EFM')}
+                        onClick={() => setCurrentMode('EFM')} hidden
                     >
-                        EFM / Exercices
                     </button>
                 </div>
 
                 <main className="main-content">
                     {currentModuleId === 'agile' && (
-                        <Hole currentChapter={currentPage} currentMode={currentMode} />
+                        <Agile currentChapter={currentPage} currentMode={currentMode} />
                     )}
                     {currentModuleId === 'cloud-native' && (
                         <CloudNative currentChapter={currentPage} currentMode={currentMode} />
+                    )}
+                    {currentModuleId === 'backend-dev' && (
+                        <BackEndDev currentChapter={currentPage} currentMode={currentMode} />
+                    )}
+                    {currentModuleId === 'gestion-bd' && (
+                        <GestionBD currentChapter={currentPage} currentMode={currentMode} />
                     )}
                 </main>
             </div>

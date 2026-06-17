@@ -10,17 +10,24 @@ export const modules = [
             'Qualité du code',
             'DevOps CI/CD',
         ],
-        component: 'Hole' // This is the existing component name
+        component: 'Agile' // This is the existing component name
     },
     {
         id: 'cloud-native',
         title: 'Cloud Native',
-        chapters: [
-            'Définir le Cloud',
-            'Définir l’approche Cloud Native',
-            'Express et Node JS',
-            'Créer des APIs REST',
-        ],
+        chapters: [ ],
         component: 'CloudNative'
+    },
+    {
+        id: 'backend-dev',
+        title: 'Développement back-end',
+        chapters: [],
+        component: 'BackEndDev'
+    },
+    {
+        id: 'gestion-bd',
+        title: 'Gestion des bases de données',
+        chapters: [],
+        component: 'GestionBD'
     }
 ];
