@@ -370,9 +370,6 @@ DROP TEMPORARY TABLE temp_clients;`}</Code>
   );
 }
 
-
-import React from 'react';
-
 function FunctionsPanel() {
   return (
     <>
