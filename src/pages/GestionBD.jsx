@@ -370,30 +370,101 @@ DROP TEMPORARY TABLE temp_clients;`}</Code>
   );
 }
 
+
 function FunctionsPanel() {
   return (
     <>
-      <p style={S.p}>Une fonction encapsule une logique réutilisable et renvoie toujours une valeur scalaire — jamais une table. Le <code>DELIMITER</code> permet d'écrire un bloc multi-lignes comme une seule unité.</p>
+      <p style={S.p}>
+        Une fonction encapsule une logique réutilisable et renvoie toujours une valeur scalaire — jamais une table. Le <code>DELIMITER</code> permet d'écrire un bloc multi-lignes comme une seule unité.
+      </p>
+
       <div style={S.conceptGrid}>
         <ConceptCard title="Déclarations informatives" pills={['DETERMINISTIC', 'READS SQL DATA', 'MODIFIES SQL DATA', 'CONTAINS SQL']} />
         <ConceptCard title="Structure" pills={['DELIMITER $$', 'CREATE FUNCTION', 'RETURNS type', 'BEGIN ... END $$', 'DELIMITER ;']} />
       </div>
-      <Tag color="blue">CREATE FUNCTION</Tag>
-      <Code lang="sql">{`USE eshop_app_db;
-DROP FUNCTION IF EXISTS uf_nombre_clients_par_ville;
-DELIMITER $$
-CREATE FUNCTION uf_nombre_clients_par_ville (ville VARCHAR(50))
-  RETURNS INT
-  READS SQL DATA
-BEGIN
-  DECLARE nombre INT;
-  SET nombre = (SELECT COUNT(*) FROM clients WHERE adresse = ville);
-  RETURN nombre;
-END $$
-DELIMITER ;
 
--- Appel
-SELECT uf_nombre_clients_par_ville('agadir');`}</Code>
+      <hr style={{ margin: '24px 0', borderColor: '#eee' }} />
+
+      {/* --- SECTION 1: DETERMINISTIC --- */}
+      <div style={{ marginBottom: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+          <Tag color="green">DETERMINISTIC</Tag>
+          <h3 style={{ margin: 0 }}>Fonction Déterministe</h3>
+        </div>
+        <p style={S.p}>
+          Une fonction déterministe retourne <strong>toujours le même résultat</strong> pour les mêmes paramètres d'entrée. Elle ne peut pas lire des tables de la base de données (qui pourraient changer) ni utiliser des fonctions non-déterministes comme <code>NOW()</code> ou <code>RAND()</code>.
+        </p>
+        <Code lang="sql">{`CREATE FUNCTION CalculateCircleArea(radius DECIMAL(10,2))
+RETURNS DECIMAL(10,2)
+DETERMINISTIC
+BEGIN
+    RETURN PI() * radius * radius;
+END;`}</Code>
+      </div>
+
+      {/* --- SECTION 2: READS SQL DATA --- */}
+      <div style={{ marginBottom: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+          <Tag color="blue">READS SQL DATA</Tag>
+          <h3 style={{ margin: 0 }}>Lecture de données</h3>
+        </div>
+        <p style={S.p}>
+          Indique au moteur de la base de données que le code <strong>lit des données</strong> à partir des tables (via un <code>SELECT</code>), mais qu'il ne modifiera jamais l'état ou le contenu de la base de données.
+        </p>
+        <Code lang="sql">{`CREATE FUNCTION GetTotalUserOrders(target_user_id INT)
+RETURNS INT
+READS SQL DATA
+BEGIN
+    DECLARE order_count INT;
+    SELECT COUNT(*) INTO order_count 
+    FROM orders 
+    WHERE user_id = target_user_id;
+    RETURN order_count;
+END;`}</Code>
+      </div>
+
+      {/* --- SECTION 3: MODIFIES SQL DATA --- */}
+      <div style={{ marginBottom: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+          <Tag color="red">MODIFIES SQL DATA</Tag>
+          <h3 style={{ margin: 0 }}>Modification de données</h3>
+        </div>
+        <p style={S.p}>
+          Indique que la fonction exécute des instructions qui <strong>modifient les données</strong> de la base de données, telles que <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, ou <code>ALTER</code>.
+        </p>
+        <Code lang="sql">{`CREATE FUNCTION InsertLogMessage(log_text VARCHAR(255))
+RETURNS INT
+MODIFIES SQL DATA
+BEGIN
+    INSERT INTO system_logs (message, created_at) 
+    VALUES (log_text, NOW());
+    RETURN LAST_INSERT_ID();
+END;`}</Code>
+      </div>
+
+      {/* --- SECTION 4: CONTAINS SQL --- */}
+      <div style={{ marginBottom: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+          <Tag color="orange">CONTAINS SQL</Tag>
+          <h3 style={{ margin: 0 }}>Contient du SQL</h3>
+        </div>
+        <p style={S.p}>
+          La fonction contient des instructions SQL standards mais <strong>ne lit et n'écrit dans aucune table</strong>. Elle est généralement utilisée pour des opérations sur des variables, des fonctions système (comme des manipulations de dates) ou des calculs mathématiques via des mots-clés SQL.
+        </p>
+        <Code lang="sql">{`CREATE FUNCTION CalculerAge(annee_naissance INT)
+RETURNS INT
+CONTAINS SQL
+BEGIN
+    DECLARE annee_actuelle INT;
+    DECLARE age INT;
+    
+    -- On récupère l'année en cours via le système (le calcul change chaque année)
+    SET annee_actuelle = YEAR(NOW()); 
+    SET age = annee_actuelle - annee_naissance;
+    
+    RETURN age;
+END;`}</Code>
+      </div>
     </>
   );
 }
