@@ -371,6 +371,8 @@ DROP TEMPORARY TABLE temp_clients;`}</Code>
 }
 
 
+import React from 'react';
+
 function FunctionsPanel() {
   return (
     <>
@@ -399,7 +401,10 @@ RETURNS DECIMAL(10,2)
 DETERMINISTIC
 BEGIN
     RETURN PI() * radius * radius;
-END;`}</Code>
+END;
+
+-- Appel
+SELECT CalculateCircleArea(5.5);`}</Code>
       </div>
 
       {/* --- SECTION 2: READS SQL DATA --- */}
@@ -420,7 +425,10 @@ BEGIN
     FROM orders 
     WHERE user_id = target_user_id;
     RETURN order_count;
-END;`}</Code>
+END;
+
+-- Appel
+SELECT GetTotalUserOrders(42);`}</Code>
       </div>
 
       {/* --- SECTION 3: MODIFIES SQL DATA --- */}
@@ -439,7 +447,10 @@ BEGIN
     INSERT INTO system_logs (message, created_at) 
     VALUES (log_text, NOW());
     RETURN LAST_INSERT_ID();
-END;`}</Code>
+END;
+
+-- Appel
+SELECT InsertLogMessage('Connexion réussie de l\\'utilisateur');`}</Code>
       </div>
 
       {/* --- SECTION 4: CONTAINS SQL --- */}
@@ -463,7 +474,10 @@ BEGIN
     SET age = annee_actuelle - annee_naissance;
     
     RETURN age;
-END;`}</Code>
+END;
+
+-- Appel
+SELECT CalculerAge(2000);`}</Code>
       </div>
     </>
   );
